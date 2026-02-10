@@ -41,30 +41,37 @@ Evaluation focuses on:
 
 ## 📂 Folder Structure
 
-bfhl-microservice/
+bfhl/
 │
 ├── src/
-│ ├── controllers/
-│ │ └── bfhl.controller.ts
-│ │
-│ ├── routes/
-│ │ └── bfhl.routes.ts
-│ │
-│ ├── services/
-│ │ ├── math.service.ts
-│ │ └── ai.service.ts
-│ │
-│ ├── utils/
-│ │ └── validators.ts
-│ │
-│ ├── app.ts
-│ └── server.ts
+│   ├── controllers/
+│   │   └── bfhl.controller.ts
+│   │   └── health.controller.ts
+│   │
+│   ├── routes/
+│   │   └── bfhl.routes.ts
+│   │   └── health.routes.ts
+│   │
+│   ├── services/
+│   │   ├── math.service.ts
+│   │   └── ai.service.ts
+│   │   └── prime.service.ts
+│   │   └── fibonacci.service.ts
+│   │
+│   ├── middlewares/
+│   │   └── error.middlewares.ts
+│   │
+│   ├── types/
+│   │   └── bfhl.types.ts
+│   ├── app.ts
+│   └── server.ts
 │
 ├── .env
 ├── package.json
 ├── tsconfig.json
 ├── nodemon.json
 └── README.md
+
 
 
 ---
